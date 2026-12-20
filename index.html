@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GREEN-API Client</title>
+  <meta
+  name="description"
+  content="GREEN-API Client — a web interface for testing WhatsApp API methods."
+>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="app">
+    <h1><span class="brand-name">GREEN-API</span> Client</h1>
+
+<div class="app-layout">
+
+  <div class="form-sections">
+
+    <section class="connection">
+      <h2>Connection Settings</h2>
+
+      <label for="apiUrl">API URL</label>
+      <input type="url" id="apiUrl" placeholder="apiUrl">
+
+      <label for="idInstance">Instance ID</label>
+      <input type="text" id="idInstance" placeholder="idInstance">
+
+      <label for="apiTokenInstance">API Token</label>
+      <input type="password" id="apiTokenInstance" placeholder="apiTokenInstance">
+
+      <button id="getSettings" type="button">Get Settings</button>
+      <button id="getStateInstance" type="button">Get State Instance</button>
+    </section>
+
+    <section class="message">
+      <h2>Send Message</h2>
+
+      <label for="chatId">Chat ID</label>
+      <input type="text" id="chatId" placeholder="Enter Chat ID">
+
+      <label for="messageText">Message</label>
+      <textarea id="messageText" placeholder="Enter your message"></textarea>
+
+      <button id="sendMessage" type="button">Send Message</button>
+    </section>
+
+    <section class="file">
+      <h2>Send File by URL</h2>
+
+      <label for="fileChatId">Chat ID</label>
+      <input type="text" id="fileChatId" placeholder="Enter Chat ID">
+
+      <label for="fileUrl">File URL</label>
+      <input type="url" id="fileUrl" placeholder="https://example.com/file.pdf">
+
+      <label for="fileName">File Name</label>
+      <input type="text" id="fileName" placeholder="example.pdf">
+
+      <button id="sendFileByUrl" type="button">Send File</button>
+    </section>
+
+  </div>
+
+  <aside class="response">
+    <h2>Server Response</h2>
+    <textarea
+  id="responseOutput"
+  readonly
+  aria-label="Server response"
+  aria-live="polite"
+  placeholder="API responses will appear here..."
+></textarea>
+  </aside>
+
+</div>
+
+<footer class="app-footer">
+  <p class="author-name">Rinat Aidarkhan</p>
+
+<p class="credit">
+  by <strong>r1narello</strong> from
+  <a href="mailto:bikosh_s@icloud.com"><strong>bikosh_s</strong></a>
+</p>
+</footer>
+
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>

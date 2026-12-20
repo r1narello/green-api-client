@@ -1,0 +1,250 @@
+/* Global Settings */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 24px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f5f6f8;
+  color: #202124;
+}
+
+/* Main Container */
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 28px;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  margin: 0 0 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Application Layout */
+
+.app-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.form-sections {
+  min-width: 0;
+}
+
+.response {
+  position: sticky;
+  top: 24px;
+  min-width: 0;
+}
+
+/* Content Sections */
+
+section,
+.response {
+  padding: 24px;
+  margin-bottom: 20px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+/* Input Fields */
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  padding: 11px 12px;
+  margin-bottom: 18px;
+  border: 1px solid #d1d5db;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #202124;
+  font: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #1683d8;
+  box-shadow: 0 0 0 3px rgba(22, 131, 216, 0.12);
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Buttons */
+
+button {
+  min-height: 40px;
+  padding: 10px 16px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 7px;
+  background: #d1d5db;
+  color: #6b7280;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: not-allowed;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+button.is-ready {
+  background: #1683d8;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+button.is-ready:hover {
+  background: #086bb8;
+}
+
+button.is-ready:active {
+  transform: scale(0.98);
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(22, 131, 216, 0.3);
+  outline-offset: 2px;
+}
+
+/* Server Response */
+
+.response textarea {
+  min-height: 420px;
+  margin-bottom: 0;
+  background: #f9fafb;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 800px) {
+  .app-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .response {
+    position: static;
+  }
+
+  .response textarea {
+    min-height: 240px;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 20px 14px;
+  }
+
+  .app {
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  section,
+  .response {
+    padding: 18px;
+  }
+
+  button {
+    margin-right: 4px;
+    margin-bottom: 8px;
+  }
+}
+
+/* Footer */
+
+.app-footer {
+  margin-top: 32px;
+  padding: 24px 0;
+  text-align: center;
+  border-top: 1px solid #e5e7eb;
+}
+
+.author-name {
+  margin: 0 0 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.app-footer a {
+  color: #6b7280;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.app-footer a:hover {
+  color: #1683d8;
+}
+
+.credit {
+  margin: 16px 0 0;
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+.credit strong {
+  color: #6b7280;
+  font-weight: 600;
+}
+
+/* Email Link Hover Effect */
+
+.credit a {
+  color: inherit;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: color 0.2s ease, background 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.credit a:hover {
+  color: #1683d8;
+  background: rgba(22, 131, 216, 0.1);
+  box-shadow: 0 0 0 3px rgba(22, 131, 216, 0.1);
+}
+
+.credit a:active {
+  background: rgba(22, 131, 216, 0.18);
+}
+
+/* Brand Identity */
+
+.brand-name {
+  color: #55952B;
+}
