@@ -8,6 +8,14 @@ GREEN-API Client is a browser-based application designed to test and interact wi
 
 It provides a simple interface for configuring API credentials, executing requests, and viewing server responses in real time.
 
+## Live Demo
+
+The application is publicly available through GitHub Pages:
+
+[GREEN-API Client](https://r1narello.github.io/green-api-client/)
+
+No local installation is required to access the live version.
+
 ## Features
 
 - Retrieve instance settings (`getSettings`)
@@ -51,7 +59,7 @@ GREEN-API Client/
 
 ## Running Locally
 
-The application requires a local HTTP server.
+For local development and testing, the application requires a local HTTP server.
 
 If Node.js is installed, run:
 

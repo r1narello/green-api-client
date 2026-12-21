@@ -88,6 +88,15 @@ textarea {
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+/* Helper Text */
+
+small {
+  display: block;
+  margin: -10px 0 16px;
+  color: #6b7280;
+  font-size: 12px;
+  line-height: 1.5;
+}
 input:focus,
 textarea:focus {
   border-color: #1683d8;
@@ -247,4 +256,13 @@ button:focus-visible {
 
 .brand-name {
   color: #55952B;
+}
+
+small a {
+  color: #1683d8;
+  text-decoration: none;
+}
+
+small a:hover {
+  text-decoration: underline;
 }
